@@ -1,5 +1,7 @@
 # withnate-social-resize
 
+[![CI](https://github.com/N-Graves/withnate-social-resize/actions/workflows/ci.yml/badge.svg)](https://github.com/N-Graves/withnate-social-resize/actions/workflows/ci.yml)
+
 Put one picture in and get it at every social media size you tick: Instagram, Facebook, X, LinkedIn,
 Pinterest, TikTok, YouTube and WhatsApp. **The whole picture is kept.** The space around it is filled
 with a blurred copy of the picture or a plain colour, instead of the platform cropping off a head or
