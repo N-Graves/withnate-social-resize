@@ -11,6 +11,25 @@ and a demo page.
 
 MIT licensed.
 
+## Try it
+
+The live version runs at [withnate.co.uk/tools/social-resize](https://withnate.co.uk/tools/social-resize/). Nothing is uploaded: the file stays in your browser.
+
+## Run it locally
+
+Needs Node.js 20 or newer and git.
+
+```bash
+git clone https://github.com/N-Graves/withnate-social-resize.git
+cd withnate-social-resize
+npm ci
+npm run demo
+```
+
+Then open http://localhost:4178/demo/ . The demo page is `demo/index.html`, served with the freshly built files from `dist/`.
+
+To use it on your own site, run `npm run build`, copy the contents of `dist/` to your site, and add the markup described under Integration below.
+
 ## Why it exists
 
 "Resize image for instagram without cropping" is one of the most common things people search for
@@ -64,6 +83,17 @@ expects is in `src/markup.html` and in `demo/index.html`.
 | `data-sr-results` | any | Preview cards with downloads |
 | `data-sr-reset` | `button` | Clears the picture |
 
+## Commands
+
+| Command | What it does |
+|---|---|
+| `npm run build` | Build into `dist/` |
+| `npm run test` | Run the tests |
+| `npm run lint` | Type-check (`tsc --noEmit`) |
+| `npm run smoke` | Build, then run the smoke check against the built output |
+| `npm run demo` | Build, then serve the demo page locally |
+| `npm run prove` | Switch off each guard in turn and confirm a test fails |
+
 ## Checks
 
 - `npm test`: 17 tests over `src/plan.ts`, where every decision lives.
@@ -76,6 +106,10 @@ expects is in `src/markup.html` and in `demo/index.html`.
 
 [`@nasdigitaluk/withnate-tool-core`](https://github.com/N-Graves/withnate-tool-core) for intake,
 header measurement, `formatBytes` and the DOM helper, bundled into the artefact.
+
+## Contributing and security
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for how to report a problem or send a change, and [SECURITY.md](SECURITY.md) for reporting a vulnerability privately. Changes are listed in [CHANGELOG.md](CHANGELOG.md).
 
 ## Licence
 
